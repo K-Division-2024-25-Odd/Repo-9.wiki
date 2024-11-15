@@ -8,7 +8,7 @@
 
 
       |Subsystem List|
-      |-----------|----------|
+      |------|------|
       |Serial.No|Subsystem|
       |1        |Contrll unit|
       |2        |Contrl unit|
