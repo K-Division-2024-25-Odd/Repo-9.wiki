@@ -8,8 +8,8 @@
 
 
       |Subsystem List|
-      |------|------|
+
       |Serial.No|Subsystem|
-      |1        |Contrll unit|
+      |1        |Shuttle|
       |2        |Contrl unit|
       |3        |Indicating unit|
