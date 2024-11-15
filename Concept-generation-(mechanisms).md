@@ -29,8 +29,10 @@ RACK AND PINION
 
 ## 5 MECHANISM 5
 
- HYDRAULIC MECHANISM 
+SCOTT AND RUSSELL LINKAGE MECHANISM
 
+
+![WhatsApp Image 2024-11-16 at 04 40 48_4188695e](https://github.com/user-attachments/assets/5e5aa05e-e2da-4897-b315-04d0aa3efc9b)
 
 
 
