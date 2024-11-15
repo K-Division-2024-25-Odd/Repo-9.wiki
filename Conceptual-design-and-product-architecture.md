@@ -7,9 +7,8 @@
 ![Functional clustering](https://github.com/user-attachments/assets/0f588fc6-d019-413d-936f-a38db6be52a8)
 
 
-|Subsystem List|
+Subsystem List
 
-Serial.No|Subsystem
-1       | Shuttle
-2       |Controll unit
-3       |ndicating unit
+1.Shuttle
+2.|Controll unit
+3.|ndicating unit
