@@ -1,6 +1,6 @@
 # NEED STATEMENT 
-
-
+   It is difficult to practice badminton without the assistance of another player . 
+    One could use a shuttle launching machine to play badminton without another player.
 
 
 ## 1.1 QUESTION AND ANSWERS
