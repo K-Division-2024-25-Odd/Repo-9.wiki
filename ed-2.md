@@ -3,3 +3,5 @@
 )
 
 
+
+![Functional clustering](https://github.com/user-attachments/assets/0f588fc6-d019-413d-936f-a38db6be52a8)
