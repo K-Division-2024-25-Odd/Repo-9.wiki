@@ -9,6 +9,8 @@
 
 Subsystem List
 
-|1.Shuttle|
-|2.Controll unit|
-|3.ndicating unit|
+1.Shuttle
+
+2.Control unit
+
+3.Indicating unit
