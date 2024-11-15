@@ -10,6 +10,6 @@
 Subsystem List
 
 Serial.No|Subsystem
-1        Shuttle
-2        Controll unit
-3        Indicating unit
+1       | Shuttle
+2       |Controll unit
+3       |ndicating unit
