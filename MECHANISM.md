@@ -4,9 +4,6 @@ ROTATING WHEEL (SLIDING )
 
 ![image](https://github.com/user-attachments/assets/fc8ccd60-fc5c-4084-8ca6-7c9a7fed6a00)
 
-![Untitled](https://github.com/user-attachments/assets/bb5683ee-79ba-426b-9e6f-6355ec5824f4)
-
-![Untitled-1](https://github.com/user-attachments/assets/32243f3c-d0a6-4ea4-8aff-e6ae6424f811)
 
 
 2 CATAPULT MECHANISM
