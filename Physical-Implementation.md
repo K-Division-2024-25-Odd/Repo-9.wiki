@@ -1,6 +1,8 @@
 ![sprints](https://github.com/user-attachments/assets/2f8da4f9-47cc-4e7c-a5ad-b9535ee3514f)
-![image](https://github.com/user-attachments/assets/5c56e517-bdfb-4a50-93cd-9400bbb2b2a2)
+
 Sprint 1: Funnel Pipe and Top
+![WhatsApp Image 2025-01-21 at 18 29 37_ddb6caf6](https://github.com/user-attachments/assets/657e23d3-bd23-4a26-bfbf-219aeef7fff8)
+
  * Purpose: This stage likely focused on the initial structure and support system for the shuttle.
    * The funnel pipe ensures a smooth and controlled entry for the shuttle into the launch mechanism.
    * The top part likely includes a holding mechanism to secure the shuttle in place before launch.
@@ -8,6 +10,8 @@ Sprint 1: Funnel Pipe and Top
    * The team would have needed to consider the size and shape of the shuttle, the angle of the funnel, and the strength of the holding mechanism.
    * Material selection would have been important to ensure durability and stability.
 Sprint 2: Counter Wheel
+![WhatsApp Image 2025-01-21 at 18 29 38_8699ab88](https://github.com/user-attachments/assets/dea34e8e-f443-48f7-a530-00df25e4e73e)
+
  * Purpose: This sprint introduced the core mechanism for controlling the launch trajectory.
    * The counter wheel likely interacts with the shuttle during launch to provide rotational force or guidance.
  * Considerations:
@@ -15,6 +19,8 @@ Sprint 2: Counter Wheel
    * They would also need to consider how the wheel would be connected and driven (e.g., by a motor, spring, or other mechanism).
 
 Sprint 3: Connections and Circuits
+![WhatsApp Image 2025-01-21 at 18 29 37_2ae3ce05](https://github.com/user-attachments/assets/b8d54730-d272-4ba8-914a-28f9e36c8c43)
+
  * Purpose: This was the integration stage, bringing together all the previously developed components.
    * The team would have assembled the funnel, top, and counter wheel, ensuring proper alignment and functionality.
    * Electrical circuits would have been designed and implemented to power and control the launch mechanism (e.g., motor control, sensors, safety features).
