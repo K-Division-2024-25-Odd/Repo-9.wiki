@@ -43,8 +43,12 @@ Final Prototype
 Additional Notes
  * Virtual Implementation: The mention of 3D isometric design suggests the team may have used computer-aided design (CAD) software to create a virtual model of their machine before building the physical prototype. This would have allowed for visualization, design iterations, and potential simulations.
  * Motor Sizing and Battery Adapter Selection: These steps are crucial for ensuring the machine has the necessary power and energy to operate effectively. 
+
+## exhibition poster
 ![1](https://github.com/user-attachments/assets/1abac450-2c3c-417f-9e0e-e00a9dd18e5d)
 
+
+## working of model video
 https://github.com/user-attachments/assets/75afbac9-6cab-4189-a581-dee74af2bec0
 
 ![image](https://github.com/user-attachments/assets/b78aec82-997b-47ef-a49a-887eb3fc70f6)
