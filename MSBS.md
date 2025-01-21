@@ -1,6 +1,5 @@
 
 # MOTOR TORQUE CALCULATIONS 
-![WhatsApp Image 2024-12-31 at 12 37 49_9ba6aba4](https://github.com/user-attachments/assets/72bf9cbb-3ada-486e-9f18-b3933be2a3e6)
 ![WhatsApp Image 2025-01-21 at 11 28 26_312886e9](https://github.com/user-attachments/assets/360b8348-6f3f-4096-92eb-0caa6197c248)
 ![WhatsApp Image 2025-01-21 at 11 28 28_4a2759e6](https://github.com/user-attachments/assets/aad2b1c6-6f0d-44ba-b198-248ec6511335)
 ![WhatsApp Image 2025-01-21 at 11 28 27_5857d200](https://github.com/user-attachments/assets/9b568792-6907-4f49-b37b-19885bd2dc28)
