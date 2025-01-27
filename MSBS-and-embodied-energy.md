@@ -25,7 +25,7 @@
 | 7 | DC Motor | 12v, 200-300RPM, torque: 0.5-1kg.cm, diameter: 25-30mm | 2 | Metal | 7800 | 25 | 0.000001 | 0.00078 | 0.0195 |
 | 8 | USB Cable | Type A to micro USB cable | 1 | Plastic | 900 | 20 | 0.000001 | 0.0009 | 0.018 |
 | 9 | Jumper Wires | (M-M), (M-F) | 1 pack each | Plastic | 900 | 20 | 0.000001 | 0.0009 | 0.018 |
-| Total |  |  |  |  |  |  |  |  | 133.25 |
+| Total |  |  |  |  |  |  |  |  | 86.3 |
 
 
 ![WhatsApp Image 2024-12-31 at 12 25 27_bbe92b3a](https://github.com/user-attachments/assets/3f3c832f-06bf-4a49-b98d-5350c4144478)
